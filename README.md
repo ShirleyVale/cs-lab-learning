@@ -1,5 +1,5 @@
 # 面向高校计算机实验课程的 AI 代码错误诊断与学习辅助系统
 
-[进入课程系统](https://cs-lab-learning-g6.wen559853.chatgpt.site/)
+[进入课程系统](https://cs-lab-learning-g6.netlify.app/)
 
 请使用课程账号登录。代码诊断、讲义问答、章节练习、错题复习、日程、教师审核和系统维护均在同一系统内完成。本仓库保留 GitHub Pages 跳转入口。
